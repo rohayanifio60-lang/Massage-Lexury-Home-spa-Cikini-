@@ -1,0 +1,6 @@
+{
+  "name": "Massage Lexury Home Spa",
+  "description": "Layanan pijat dan spa mewah khusus panggilan ke rumah, apartemen, dan hotel (Home Service Only) berbasis di Jl. Cikini Raya No.105, Menteng, Jakarta Pusat. WhatsApp 0858-8168-5215.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
